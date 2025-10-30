@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIDDHARTHA | Música que Transforma</title>
+    <link rel="icon" href="siddartha.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-music"></i> SIDDHARTHA
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="#sobre"><i class="fas fa-user"></i> Sobre Él</a></li>
+                <li><a href="#musica"><i class="fas fa-compact-disc"></i> Música</a></li>
+                <li><a href="#canciones"><i class="fas fa-headphones"></i> Canciones</a></li>
+                <li><a href="#galeria"><i class="fas fa-images"></i> Galería</a></li>
+                <li><a href="#tour"><i class="fas fa-ticket-alt"></i> Tour</a></li>
+                <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-particles"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Artista Mexicano</div>
+            <h1 class="hero-title">SIDDHARTHA</h1>
+            <p class="hero-subtitle">Música que Transforma el Alma</p>
+            <div class="hero-buttons">
+                <a href="#musica" class="btn btn-primary">
+                    <i class="fas fa-play"></i> Escuchar Ahora
+                </a>
+                <a href="#tour" class="btn btn-secondary">
+                    <i class="fas fa-calendar"></i> Ver Fechas
+                </a>
+            </div>
+            <div class="hero-social">
+                <a href="https://spotify.link/4WFWVvTwSXb" target="_blank"><i class="fab fa-spotify"></i></a>
+                <a href="https://youtube.com/@yosoysiddhartha?si=LjT4ACtjhKeWZ-G9" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/iamsiddhartha?igsh=MW1memhsaGtjb3Nkcw==" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/17H6qyrovW/" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+            <p>Scroll</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <!-- AQUÍ VA TU IMAGEN -->
+                        <img src="siddartha.jpg" alt="Siddhartha" class="profile-img">
+                        <!-- Ejemplo: <img src="siddhartha.jpg" alt="Siddhartha" class="profile-img"> -->
+                    </div>
+                    <div class="floating-card card-1">
+                        <i class="fas fa-guitar"></i>
+                        <p>5+ Álbumes</p>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-heart"></i>
+                        <p>1M+ Fans</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-label"><i class="fas fa-star"></i> Biografía</span>
+                    <h2>Jorge Siddhartha González Ibarra</h2>
+                    <p class="lead">Cantautor mexicano que ha conquistado corazones con su estilo único que fusiona rock alternativo, indie y pop.</p>
+                    <p>Originario de Guadalajara, Jalisco, Siddhartha comenzó su carrera musical con la banda Zoé antes de lanzarse como solista. Su música se caracteriza por letras introspectivas, melodías envolventes y una producción cuidadosa que crea atmósferas únicas.</p>
+                    <p>Con álbumes como "El Vuelo del Pez", "Náufrago" y "00:00", ha demostrado ser uno de los artistas más innovadores de la escena musical mexicana contemporánea.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-music"></i></div>
+                            <h3>5+</h3>
+                            <p>Álbumes de Estudio</p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-users"></i></div>
+                            <h3>1M+</h3>
+                            <p>Oyentes Mensuales</p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-microphone"></i></div>
+                            <h3>100+</h3>
+                            <p>Shows en Vivo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="musica" class="video-section">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-video"></i> Experiencia Visual</span>
+            <h2>Descubre Su Música</h2>
+            <p class="section-description">Sumérgete en el universo sonoro de Siddhartha</p>
+            <div class="video-container">
+                <video class="responsive-video" controls preload="metadata" poster="videos/poster.jpg">
+                    <!-- Primary format (MP4/H.264 for broad support) -->
+                    <source src="siddartha.mp4" type="video/mp4">
+
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discography Section -->
+    <section class="discography">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-compact-disc"></i> Discografía</span>
+            <h2>Álbumes Destacados</h2>
+            <div class="albums-grid">
+                <div class="album-card">
+                    <div class="album-cover">
+                        <!-- AQUÍ VA LA IMAGEN DEL ÁLBUM -->
+                        <img src="album_00.jpg" alt="00:00">
+                        <!-- Si no tienes la imagen, se mostrará el placeholder -->
+                    </div>
+                    <div class="album-info">
+                        <h3>00:00</h3>
+                        <p class="album-year">2019</p>
+                        <p class="album-description">Un viaje introspectivo a través de la medianoche</p>
+                        <div class="album-links">
+                            <a href="https://open.spotify.com/intl-es/album/371qTqzTdc0reynwwfM2Bt?si=dgZ0xWSHR7SX0QoQxUgwRg" target="_blank" class="album-link spotify">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                            <a href="https://youtube.com/playlist?list=PL4Tdvgcfby6LVhlyUAsT8T7onG3cY_ebh&si=HujD4JaeNHleGK4S" target="_blank" class="album-link youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">
+                        <!-- AQUÍ VA LA IMAGEN DEL ÁLBUM -->
+                        <img src="album_naufrago.jpg" alt="Náufrago">
+                    </div>
+                    <div class="album-info">
+                        <h3>Náufrago</h3>
+                        <p class="album-year">2016</p>
+                        <p class="album-description">Historias de deriva y redención</p>
+                        <div class="album-links">
+                            <a href="https://open.spotify.com/intl-es/album/07Ght6RYliCbCdKKbElmWK?si=zOOeDSIJS4uzfAlHSt9Y7w" target="_blank" class="album-link spotify">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                            <a href="https://youtube.com/playlist?list=PL4Tdvgcfby6ISCof4fRp6qbUvFIV-Jydo&si=sH6lpIDmqL27_Rbu" target="_blank" class="album-link youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">
+                        <!-- AQUÍ VA LA IMAGEN DEL ÁLBUM -->
+                        <img src="album_vuelo.jpg" alt="El Vuelo del Pez">
+                    </div>
+                    <div class="album-info">
+                        <h3>El Vuelo del Pez</h3>
+                        <p class="album-year">2014</p>
+                        <p class="album-description">Experimentación sonora y poética</p>
+                        <div class="album-links">
+                            <a href="https://open.spotify.com/intl-es/album/0SqnwTypGiqyepYqmtXjPD?si=nSf4KuF-T2u5c50RtmF1Ig" target="_blank" class="album-link spotify">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                            <a href="https://youtube.com/playlist?list=PL4Tdvgcfby6JBWCmWBR1JnBwaA7e3zXLD&si=slzqii9brphc0m0b" target="_blank" class="album-link youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">
+                        <!-- AQUÍ VA LA IMAGEN DEL ÁLBUM -->
+                        <img src="album_unicos.jpg" alt="Únicos">
+                    </div>
+                    <div class="album-info">
+                        <h3>Únicos</h3>
+                        <p class="album-year">2021</p>
+                        <p class="album-description">Celebración de la individualidad</p>
+                        <div class="album-links">
+                            <a href="https://open.spotify.com/intl-es/album/2WdHl1k6TfiQ7UUT4HSsPP?si=aUOUIH63Rd6Anjd6hB2uDw" target="_blank" class="album-link spotify">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                            <a href="https://youtube.com/playlist?list=PL4Tdvgcfby6JFrHph_YkSA0Q6Z7MlVe1o&si=vdBzk3qyNs_zcKFi" target="_blank" class="album-link youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Songs Section -->
+    <section id="canciones" class="songs">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-headphones"></i> Top Canciones</span>
+            <h2>Sus Mejores Éxitos</h2>
+            <div class="songs-grid">
+                <div class="song-card">
+                    <div class="song-number">01</div>
+                    <div class="song-info">
+                        <h3>Brújula</h3>
+                        <p>Del álbum "00:00"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/6i4IheCT4X0cZrrkmrQGsn?si=472039b5d851404e" target="_blank" class="song-link" title="Escuchar en Spotify">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/BaqOB-EvppM?si=q2b5y6Qi482L3klt" target="_blank" class="song-link" title="Ver en YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">02</div>
+                    <div class="song-info">
+                        <h3>00:00</h3>
+                        <p>Del álbum "00:00"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/7l4cSfrED7RrtT0t5CSOzv?si=f46e49d3bec5475c" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/eJwXivMnxcY?si=hdF8K1iDg-9JKZLV" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">03</div>
+                    <div class="song-info">
+                        <h3>Tarde</h3>
+                        <p>Del álbum "Únicos"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/3EcsBKooLv8jotNKmuYQyd?si=9727ae51c297403c" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/yKez26lvTqI?si=phJ7GJLXNt92W4Wx" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">04</div>
+                    <div class="song-info">
+                        <h3>Loco</h3>
+                        <p>Del álbum "El vuelo del pez"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/1kRBzwYo4IHhSUJkJbdvfH?si=11bd5bedbc0247d4" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/TLPn_-KqK5c?si=xI5onfkwQPUx1OXM" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">05</div>
+                    <div class="song-info">
+                        <h3>Naufrago</h3>
+                        <p>Del álbum "Náufrago"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/2tDP8CLX7r9DhSYwGhVkRs?si=58fbefe1ed804238" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/xgyJsfXkD_4?si=6byr-4QKeIRzYcuZ" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">06</div>
+                    <div class="song-info">
+                        <h3>Bacalar</h3>
+                        <p>Del álbum "El vuelo del pez"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/2DrMtWsICvlJ2X4QBqasNk?si=1d538e99586f4fb1 target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/Rux-Q_nPrp0?si=QPNpJKkFDAhUIuve" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">07</div>
+                    <div class="song-info">
+                        <h3>A la Distancia</h3>
+                        <p>Del álbum "Únicos"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/42YCVyQudfHNGMD4I5LzUI?si=64fd7fae7cb44f07" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/KmWzN0YTxZ4?si=1ec98y40VlZ8aj46" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="song-card">
+                    <div class="song-number">08</div>
+                    <div class="song-info">
+                        <h3>Ser Parte</h3>
+                        <p>Del álbum "Únicos"</p>
+                    </div>
+                    <div class="song-links">
+                        <a href="https://open.spotify.com/intl-es/track/3ONxFMHXamgGmYLPHcwECM?si=26feb1a327d145ce" target="_blank" class="song-link">
+                            <i class="fab fa-spotify"></i>
+                        </a>
+                        <a href="https://youtu.be/-XZud3y0aLI?si=qR4QsjEGOuPtu6ez" target="_blank" class="song-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-camera"></i> Galería</span>
+            <h2>Momentos Memorables</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- AQUÍ VAN TUS IMÁGENES -->
+                    <img src="galeria1.jpg" alt="Siddhartha en concierto">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria2.jpg" alt="Siddhartha tocando">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria3.jpg" alt="Siddhartha backstage">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria4.jpg" alt="Siddhartha con fans">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria5.jpg" alt="Siddhartha en estudio">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria6.png" alt="Siddhartha live">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria7.jpg" alt="Siddhartha y Yuya">
+                </div>
+                <div class="gallery-item">
+                    <img src="galeria8.jpg" alt="Siddhartha random">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Section -->
+    <section id="tour" class="tour">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-map-marker-alt"></i> En Vivo</span>
+            <h2>Próximas Fechas</h2>
+            <div class="tour-list">
+                <div class="tour-item">
+                    <div class="tour-date">
+                        <span class="day">15</span>
+                        <span class="month">NOV</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Ciudad de México</h3>
+                        <p><i class="fas fa-map-pin"></i> Auditorio Nacional</p>
+                        <p class="tour-time"><i class="fas fa-clock"></i> 21:00 hrs</p>
+                    </div>
+                    <a href="#" class="btn btn-small btn-tour">
+                        <i class="fas fa-ticket-alt"></i> Boletos
+                    </a>
+                </div>
+                <div class="tour-item">
+                    <div class="tour-date">
+                        <span class="day">22</span>
+                        <span class="month">NOV</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Guadalajara</h3>
+                        <p><i class="fas fa-map-pin"></i> Teatro Diana</p>
+                        <p class="tour-time"><i class="fas fa-clock"></i> 20:30 hrs</p>
+                    </div>
+                    <a href="#" class="btn btn-small btn-tour">
+                        <i class="fas fa-ticket-alt"></i> Boletos
+                    </a>
+                </div>
+                <div class="tour-item">
+                    <div class="tour-date">
+                        <span class="day">30</span>
+                        <span class="month">NOV</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Monterrey</h3>
+                        <p><i class="fas fa-map-pin"></i> Arena Monterrey</p>
+                        <p class="tour-time"><i class="fas fa-clock"></i> 21:00 hrs</p>
+                    </div>
+                    <a href="#" class="btn btn-small btn-tour">
+                        <i class="fas fa-ticket-alt"></i> Boletos
+                    </a>
+                </div>
+                <div class="tour-item">
+                    <div class="tour-date">
+                        <span class="day">07</span>
+                        <span class="month">DIC</span>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Puebla</h3>
+                        <p><i class="fas fa-map-pin"></i> Auditorio Metropolitano</p>
+                        <p class="tour-time"><i class="fas fa-clock"></i> 20:00 hrs</p>
+                    </div>
+                    <a href="#" class="btn btn-small btn-tour">
+                        <i class="fas fa-ticket-alt"></i> Boletos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label"><i class="fas fa-share-alt"></i> Conecta</span>
+                    <h2>Síguelo en Redes</h2>
+                    <p>Mantente al día con las últimas noticias, lanzamientos y shows en vivo de Siddhartha.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/iamsiddhartha?igsh=MW1memhsaGtjb3Nkcw==" target="_blank" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/17H6qyrovW/" target="_blank" class="social-link facebook">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://x.com/IamSiddhartha?t=ALVOzZ3J41EawMunmGl80Q&s=09" target="_blank" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://spotify.link/4WFWVvTwSXb" target="_blank" class="social-link spotify">
+                            <i class="fab fa-spotify"></i>
+                            <span>Spotify</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://youtube.com/@yosoysiddhartha?si=LjT4ACtjhKeWZ-G9" target="_blank" class="social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="newsletter">
+                    <div class="newsletter-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Newsletter Exclusivo</h3>
+                    <p>Recibe noticias, lanzamientos y contenido exclusivo directamente en tu correo</p>
+                    <form class="newsletter-form">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Suscribirme Ahora
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i> SIDDHARTHA
+                    </div>
+                    <p>Música que transforma el alma. Artista mexicano innovando en la escena alternativa e indie.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/iamsiddhartha?igsh=MW1memhsaGtjb3Nkcw==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/17H6qyrovW/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/IamSiddhartha?t=ALVOzZ3J41EawMunmGl80Q&s=09" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://spotify.link/4WFWVvTwSXb" target="_blank"><i class="fab fa-spotify"></i></a>
+                        <a href="https://youtube.com/@yosoysiddhartha?si=LjT4ACtjhKeWZ-G9" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre">Biografía</a></li>
+                        <li><a href="#musica">Música</a></li>
+                        <li><a href="#tour">Tour</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Música</h4>
+                    <ul>
+                        <li><a href="#canciones">Canciones</a></li>
+                        <li><a href="https://open.spotify.com/artist/0ECa6M5vbgvLOOSws4KPgy" target="_blank">Spotify</a></li>
+                        <li><a href="https://youtube.com/@yosoysiddhartha?si=LjT4ACtjhKeWZ-G9" target="_blank">YouTube</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Prensa</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Siddhartha. Todos los derechos reservados.</p>
+                <p>Hecho con <i class="fas fa-heart"></i> para los fans</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Newsletter form
+        document.querySelector('.newsletter-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('¡Gracias por suscribirte! 🎵 Pronto recibirás noticias exclusivas de Siddhartha.');
+            e.target.reset();
+        });
+
+        // Animate on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.album-card, .song-card, .tour-item, .gallery-item').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Hero particles effect
+        const heroParticles = document.querySelector('.hero-particles');
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 3 + 's';
+            particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            heroParticles.appendChild(particle);
+        }
+    </script>
+</body>
+</html>
